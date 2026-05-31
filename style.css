@@ -1,221 +1,174 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     background: hsl(221, 100%, 96%);
     display: flex;
     justify-content: center;
-    height: 100vh;
     align-items: center;
-    position: relative;
+    min-height: 100vh;
+    font-family: Verdana, sans-serif; 
 }
 
-.card1 {
-    background: linear-gradient(to bottom,
-            hsl(252, 100%, 67%),
-            hsl(241, 81%, 54%));
-    width: 480px;
-    height: 720px;
+
+.main-container {
+    display: flex;
+    flex-wrap: wrap; 
+    background: hsl(0, 0%, 100%);
     border-radius: 35px;
-    position: absolute;
-    z-index: 2;
-    margin-left: -420px;
+    box-shadow: 10px 20px 40px rgba(120, 87, 255, 0.1);
+    max-width: 730px;
+    width: 100%;
+}
 
-
+/* =========================================
+   3. STRUCTURA CARDURILOR
+========================================= */
+.card1 {
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    flex: 1; 
+    min-width: 320px; 
+    border-radius: 35px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 .card2 {
-    background: hsl(0, 0%, 100%);
-    width: 480px;
-    height: 720px;
-    border-radius: 35px;
-    position: absolute;
-    z-index: 1;
-    margin-left: 420px;
-}
-
-.components {
+    flex: 1;
+    min-width: 320px;
+    padding: 40px;
     display: flex;
-    align-items: center;
     flex-direction: column;
 }
+
 
 .titlu1 {
     color: hsl(241, 100%, 89%);
-    font-size: 32px;
-    font-family: verdana;
+    font-size: 24px;
     font-weight: 600;
-    margin-top: 40px;
+    margin-bottom: 30px;
 }
 
 .circle {
-    background: linear-gradient(to bottom,
-            hsla(256, 72%, 46%, 1),
-            hsl(252, 78%, 58%));
-    width: 250px;
-    height: 250px;
+    background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    width: 180px;
+    height: 180px;
     border-radius: 50%;
     display: flex;
-    align-items: center;
     flex-direction: column;
-
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
 }
 
 .p76 {
-    font-family: verdana;
-    font-size: 70px;
+    font-size: 60px;
     color: white;
-    font-weight: 500;
+    font-weight: bold;
 }
 
 .p100 {
-    font-family: verdana;
     font-size: 15px;
     color: hsl(241, 100%, 89%);
-    margin-top: -60px;
+    opacity: 0.7;
 }
 
 .great {
-    font-family: verdana;
     color: white;
-    font-size: 40px;
+    font-size: 30px;
     font-weight: bold;
+    margin-bottom: 15px;
 }
 
 .text {
     color: hsl(241, 100%, 89%);
-    font-family: verdana;
-    font-size: 20px;
-    text-align: center;
+    font-size: 16px;
 }
 
+
 .titlu2 {
-    margin-left: 120px;
-    font-family: verdana;
-    font-size: 32px;
+    font-size: 24px;
     color: rgb(42, 42, 42);
     font-weight: bold;
-    margin-top:70px;
+    margin-bottom: 30px;
 }
+
 
 .components2 {
     display: flex;
     flex-direction: column;
-    margin-left: 120px;
+    gap: 15px; 
+    margin-bottom: 30px;
 }
 
-.caseta1 {
+
+.caseta1, .caseta2, .caseta3, .caseta4 {
     display: flex;
-    justify-content: center;
-    background: rgb(255, 237, 237);
-    height: 80px;
-    width: 330px;
-    border-radius: 20px;
-
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-radius: 10px;
+    width: 100%;
 }
+
+.caseta1 { background: rgb(255, 237, 237); }
+.caseta2 { background: rgb(251, 244, 228); }
+.caseta3 { background: hsl(166, 100%, 90%); }
+.caseta4 { background: hsl(235, 100%, 96%); }
+
+
+.group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.reaction { color: hsl(0, 100%, 67%); }
+.memory { color: hsl(39, 100%, 56%); }
+.verbal { color: hsl(166, 100%, 37%); }
+.visual { color: hsl(234, 85%, 45%); }
 
 .row {
     display: flex;
-    justify-content: space-between;
-    width: 90%;
-    align-items: center;
-
-}
-
-.group {
-    display: flex;
     align-items: center;
     gap: 5px;
-
-}
-
-.reaction {
-    font-family: verdana;
-    color: hsl(0, 100%, 67%);
-    font-weight: 600;
-    font-size: 20px;
-}
-
-.group {
-    display: flex;
-    align-items: center;
-
 }
 
 .number1 {
-    font-family: verdana;
     font-weight: bold;
-    font-size: 17px;
+    font-size: 16px;
+    color: rgb(42, 42, 42);
 }
 
 .number2 {
-    color: hsl(223, 6%, 48%);
     font-weight: bold;
-    font-size: 17px;
-    font-family: verdana;
+    font-size: 16px;
+    color: hsl(223, 6%, 48%);
 }
 
-.caseta2 {
-    display: flex;
-    justify-content: center;
-    background: rgb(251, 244, 228);
-    height: 80px;
-    width: 330px;
-    border-radius: 20px;
-    margin-top: 20px;
+
+.button {
+    background: hsl(242, 20%, 28%);
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s ease; /* Efect fin cand pui mouse-ul */
 }
 
-.memory {
-    font-family: verdana;
-    color: hsl(39, 100%, 56%);
-    font-weight: 600;
-    font-size: 20px;
-}
 
-.caseta3 {
-    display: flex;
-    justify-content: center;
-    background: hsl(166, 100%, 90%);
-    height: 80px;
-    width: 330px;
-    border-radius: 20px;
-    margin-top: 20px;
-}
-
-.verbal {
-    font-family: verdana;
-    color: hsl(166, 100%, 37%);
-    font-weight: 600;
-    font-size: 20px;
-}
-
-.caseta4{
-    display: flex;
-    justify-content: center;
-    background: hsl(235, 100%, 96%);
-    height: 80px;
-    width: 330px;
-    border-radius: 20px;
-    margin-top: 20px;
-}
-
-.visual{
-    font-family: verdana;
-    color: hsl(234, 85%, 45%);
-    font-weight: 600;
-    font-size: 20px;
-}
-
-.button{
-    background:hsl(242, 20%, 28%);
-    color:white;
-    padding: 20px 60px;
-    font-size:18px;
-    border:none;
-    border-radius:50px;
-    cursor:pointer;
-    margin-top:50px;
-    width:90%;
-}
-
-.button:hover{
-   background: hsl(242, 20%, 38%); 
-  transform: scale(1.02);  
+.button:hover {
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    transform: scale(1.02);  
 }
