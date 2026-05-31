@@ -24,9 +24,7 @@ body {
     width: 100%;
 }
 
-/* =========================================
-   3. STRUCTURA CARDURILOR
-========================================= */
+
 .card1 {
     background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
     flex: 1; 
@@ -164,7 +162,7 @@ body {
     border-radius: 50px;
     cursor: pointer;
     width: 100%;
-    transition: 0.3s ease; /* Efect fin cand pui mouse-ul */
+    transition: 0.3s ease; 
 }
 
 
